@@ -1,0 +1,139 @@
+saison,couple,place,finaliste,note_z_moy,celebrite,categorie,abandon
+26,Adam & Jenna,1,TRUE,1.2339667093185809,Adam Rippon,Sportif,FALSE
+26,Josh & Sharna,2,TRUE,0.29356635413529975,Josh Norman,Sportif,FALSE
+26,Tonya & Sasha,3,TRUE,-0.10010419023661969,Tonya Harding,Sportif,FALSE
+26,Jennie & Keo,4,FALSE,-0.7377913232841055,Jennie Finch Daigle,Sportif,FALSE
+26,Chris & Witney,4,FALSE,-0.22924933243440662,Chris Mazdzer,Sportif,FALSE
+26,Mirai & Alan,4,FALSE,0.6927774808490944,Mirai Nagasu,Sportif,FALSE
+26,Kareem & Lindsay,7,FALSE,-1.5296055993318591,Kareem Abdul-Jabbar,Sportif,FALSE
+26,Arike & Gleb,7,FALSE,0.08837227237305709,Arike Ogunbowale,Sportif,FALSE
+26,Jamie & Artem,9,FALSE,-0.8017837257372732,Jamie Anderson,Sportif,FALSE
+26,Johnny & Emma,9,FALSE,-1.2026755886059097,Johnny Damon,Sportif,FALSE
+27,Bobby & Sharna,1,TRUE,-0.7862275601365178,Bobby Bones,Médias & autres,FALSE
+27,Milo & Witney,2,TRUE,0.8217911052232013,Milo Manheim,Acteur/actrice,FALSE
+27,Evanna & Keo,3,TRUE,0.4232268845011195,Evanna Lynch,Acteur/actrice,FALSE
+27,Alexis & Alan,4,TRUE,0.6133300554463668,Alexis Ren,Médias & autres,FALSE
+27,Joe & Jenna,5,FALSE,-1.8163709707116382,Joe Amabile,Téléréalité,FALSE
+27,Juan Pablo & Cheryl,5,FALSE,0.9826952819251535,Juan Pablo Di Pace,Acteur/actrice,FALSE
+27,John & Emma,7,FALSE,-0.4574973030199384,John Schneider,Musique,FALSE
+27,DeMarcus & Lindsay,7,FALSE,0.3155102697143545,DeMarcus Ware,Sportif,FALSE
+27,Mary Lou & Sasha,9,FALSE,0.08081981081171287,Mary Lou Retton,Sportif,FALSE
+27,Tinashe & Brandon,10,FALSE,1.014298195365391,Tinashe,Musique,FALSE
+27,Nancy & Val,11,FALSE,-0.42572655677611354,Nancy McKeon,Acteur/actrice,FALSE
+27,Danelle & Artem,12,FALSE,-1.0923672314299346,Danelle Umstead,Sportif,FALSE
+27,Nikki & Gleb,13,FALSE,-0.957752596992694,Nikki Glaser,Médias & autres,FALSE
+28,Hannah & Alan,1,TRUE,0.42820937430597517,Hannah Brown,Téléréalité,FALSE
+28,Kel & Witney,2,TRUE,0.39046181967692384,Kel Mitchell,Acteur/actrice,FALSE
+28,Ally & Sasha,3,TRUE,0.8071275812346234,Ally Brooke,Musique,FALSE
+28,Lauren & Gleb,4,TRUE,0.017618862527706964,Lauren Alaina,Musique,FALSE
+28,James & Emma,5,FALSE,0.6351641806325059,James Van Der Beek,Acteur/actrice,FALSE
+28,Sean & Lindsay,6,FALSE,-1.6851065151140545,Sean Spicer,Médias & autres,FALSE
+28,Kate & Pasha,7,FALSE,0.06685236305257937,Kate Flannery,Acteur/actrice,FALSE
+28,Karamo & Jenna,8,FALSE,-0.46562464784743,Karamo Brown,Téléréalité,FALSE
+28,Sailor & Val,9,FALSE,0.4603936468371638,Sailor Brinkley-Cook,Médias & autres,FALSE
+28,Lamar & Peta,10,FALSE,-1.9331210816602094,Lamar Odom,Sportif,FALSE
+28,Ray & Cheryl,11,FALSE,-0.6484069657913665,Ray Lewis,Sportif,TRUE
+28,Mary & Brandon,12,FALSE,-0.13589358889206565,Mary Wilson,Musique,FALSE
+29,Kaitlyn & Artem,1,TRUE,0.713764771948142,Kaitlyn Bristowe,Téléréalité,FALSE
+29,Nev & Jenna,2,TRUE,0.9164969314475822,Nev Schulman,Médias & autres,FALSE
+29,Nelly & Daniella,3,TRUE,-0.734355553167637,Nelly,Musique,FALSE
+29,Justina & Sasha,4,TRUE,0.37470379271275805,Justina Machado,Acteur/actrice,FALSE
+29,Skai & Alan,5,FALSE,0.11334244378233517,Skai Jackson,Acteur/actrice,FALSE
+29,Johnny & Britt,6,FALSE,0.4672091004532438,Johnny Weir,Sportif,FALSE
+29,AJ & Cheryl,7,FALSE,0.09859806916398656,AJ McLean,Musique,FALSE
+29,Chrishell & Gleb,8,FALSE,-0.5962163390787929,Chrishell Stause,Téléréalité,FALSE
+29,Jeannie & Brandon,9,FALSE,-0.05596795420124212,Jeannie Mai,Médias & autres,TRUE
+29,Monica & Val,10,FALSE,0.11058160408814117,Monica Aldama,Téléréalité,FALSE
+29,Vernon & Peta,11,FALSE,-0.385169673937319,Vernon Davis,Sportif,FALSE
+29,Jesse & Sharna,12,FALSE,-0.38540906232003264,Jesse Metcalfe,Acteur/actrice,FALSE
+29,Anne & Keo,13,FALSE,-0.5499301026237609,Anne Heche,Acteur/actrice,FALSE
+29,Carole & Pasha,14,FALSE,-2.086554138896234,Carole Baskin,Téléréalité,FALSE
+29,Charles & Emma,15,FALSE,-1.792363045675545,Charles Oakley,Sportif,FALSE
+30,Iman & Daniella,1,TRUE,-0.4278503125139387,Iman Shumpert,Sportif,FALSE
+30,JoJo & Jenna,2,TRUE,1.1247203440107945,JoJo Siwa,Musique,FALSE
+30,Cody & Cheryl,3,TRUE,-0.7244875949242189,Cody Rigsby,Médias & autres,FALSE
+30,Amanda & Alan,4,TRUE,0.6568033894585878,Amanda Kloots,Médias & autres,FALSE
+30,Suni & Sasha,5,FALSE,0.2982469844920517,Suni Lee,Sportif,FALSE
+30,Melora & Artem,6,FALSE,0.4437084452613175,Melora Hardin,Acteur/actrice,FALSE
+30,Jimmie & Emma,7,FALSE,-0.16794926644313898,Jimmie Allen,Musique,FALSE
+30,Olivia & Val,8,FALSE,0.5740949873328498,Olivia Jade,Médias & autres,FALSE
+30,The Miz & Witney,9,FALSE,-0.3483590404918388,"Mike ""The Miz"" Mizanin",Sportif,FALSE
+30,Kenya & Brandon,10,FALSE,-0.3614178571886937,Kenya Moore,Téléréalité,FALSE
+30,Melanie & Gleb,11,FALSE,0.4218633487408875,Melanie C,Musique,FALSE
+30,Matt & Lindsay,12,FALSE,-0.7777470249915461,Matt James,Téléréalité,FALSE
+30,Brian & Sharna,13,FALSE,-1.0732227341351255,Brian Austin Green,Acteur/actrice,FALSE
+30,Christine & Pasha,14,FALSE,-0.04242112072686949,Christine Chiu,Téléréalité,FALSE
+30,Martin & Britt,15,FALSE,-2.914090241130169,Martin Kove,Acteur/actrice,FALSE
+31,Charli & Mark,1,TRUE,1.314073346318554,Charli D'Amelio,Médias & autres,FALSE
+31,Gabby & Val,2,TRUE,0.804743534006411,Gabby Windey,Téléréalité,FALSE
+31,Wayne & Witney,3,TRUE,0.7201130423990367,Wayne Brady,Acteur/actrice,FALSE
+31,Shangela & Gleb,4,TRUE,0.117569077138797,Shangela,Téléréalité,FALSE
+31,Daniel & Britt,5,FALSE,-0.09102185449274383,Daniel Durant,Acteur/actrice,FALSE
+31,Trevor & Emma,6,FALSE,-0.3195655561647967,Trevor Donovan,Acteur/actrice,FALSE
+31,Vinny & Koko,7,FALSE,-1.3961703518549091,Vinny Guadagnino,Téléréalité,FALSE
+31,Heidi & Artem,8,FALSE,0.24308058646978176,Heidi D'Amelio,Médias & autres,FALSE
+31,Jordin & Brandon,9,FALSE,-0.08932781649498507,Jordin Sparks,Musique,FALSE
+31,Jessie & Alan,10,FALSE,-0.7603484395704905,Jessie James Decker,Musique,FALSE
+31,Joseph & Daniella,11,FALSE,-0.49045790018549273,Joseph Baena,Sportif,FALSE
+31,Selma & Sasha,12,FALSE,0.5392604870631786,Selma Blair,Acteur/actrice,TRUE
+31,Sam & Cheryl,13,FALSE,-1.0605363891605895,Sam Champion,Médias & autres,FALSE
+31,Cheryl & Louis,14,FALSE,-1.3301338400602398,Cheryl Ladd,Acteur/actrice,FALSE
+31,Teresa & Pasha,15,FALSE,-1.1059391642933911,Teresa Giudice,Téléréalité,FALSE
+31,Jason & Peta,16,FALSE,-1.3098750232889733,Jason Lewis,Acteur/actrice,FALSE
+32,Xochitl & Val,1,TRUE,1.0483215049206447,Xochitl Gomez,Acteur/actrice,FALSE
+32,Jason & Daniella,2,TRUE,0.7187109737840982,Jason Mraz,Musique,FALSE
+32,Ariana & Pasha,3,TRUE,0.7395021564073013,Ariana Madix,Téléréalité,FALSE
+32,Charity & Artem,4,TRUE,0.7325309744690363,Charity Lawson,Téléréalité,FALSE
+32,Alyson & Sasha,5,TRUE,-0.8416245243301287,Alyson Hannigan,Acteur/actrice,FALSE
+32,Harry & Rylee,6,FALSE,-1.238725011332178,Harry Jowsey,Téléréalité,FALSE
+32,Barry & Peta,7,FALSE,-0.6496361614255552,Barry Williams,Acteur/actrice,FALSE
+32,Lele & Brandon,8,FALSE,0.3467708834409392,Lele Pons,Musique,FALSE
+32,Mauricio & Emma,9,FALSE,-0.7525228659503205,Mauricio Umansky,Téléréalité,FALSE
+32,Mira & Gleb,10,FALSE,-0.2083158237069272,Mira Sorvino,Acteur/actrice,FALSE
+32,Adrian & Britt,11,FALSE,-0.44113901979065007,Adrian Peterson,Sportif,FALSE
+32,Tyson & Jenna,12,FALSE,-0.9296486034074393,Tyson Beckford,Médias & autres,FALSE
+32,Jamie Lynn & Alan,13,FALSE,-0.5293546236681328,Jamie Lynn Spears,Musique,FALSE
+32,Matt & Koko,14,FALSE,-1.2847062774952633,Matt Walsh,Acteur/actrice,FALSE
+33,Joey & Jenna,1,TRUE,0.9391674386582217,Joey Graziadei,Téléréalité,FALSE
+33,Ilona & Alan,2,TRUE,-0.17990833839336665,Ilona Maher,Sportif,FALSE
+33,Chandler & Brandon,3,TRUE,1.1941436999873658,Chandler Kinney,Musique,FALSE
+33,Stephen & Rylee,4,TRUE,-0.07814816062111322,Stephen Nedoroscik,Sportif,FALSE
+33,Danny & Witney,5,TRUE,-0.004650245003128192,Danny Amendola,Sportif,FALSE
+33,Dwight & Daniella,6,FALSE,-0.39862400055912217,Dwight Howard,Sportif,FALSE
+33,Jenn & Sasha,7,FALSE,0.17721269639408005,Jenn Tran,Téléréalité,FALSE
+33,Phaedra & Val,8,FALSE,-0.18778381906965924,Phaedra Parks,Téléréalité,FALSE
+33,Brooks & Gleb,9,FALSE,-0.143042500670241,Brooks Nader,Médias & autres,FALSE
+33,Eric & Britt,10,FALSE,-1.4751028808836952,Eric Roberts,Acteur/actrice,FALSE
+33,Reginald & Emma,10,FALSE,-1.5980925546023639,Reginald VelJohnson,Acteur/actrice,FALSE
+33,Tori & Pasha,12,FALSE,-0.7121178480708621,Tori Spelling,Acteur/actrice,FALSE
+33,Anna & Ezra,12,FALSE,-0.5993039803551257,Anna Delvey,Médias & autres,FALSE
+34,Robert & Witney,1,TRUE,0.7349312397609068,Robert Irwin,Médias & autres,FALSE
+34,Alix & Val,2,TRUE,0.7438528867092494,Alix Earle,Médias & autres,FALSE
+34,Jordan & Ezra,3,TRUE,0.3169456032042979,Jordan Chiles,Sportif,FALSE
+34,Dylan & Daniella,4,TRUE,0.03353008192460601,Dylan Efron,Téléréalité,FALSE
+34,Elaine & Alan,5,TRUE,-0.23219415487266848,Elaine Hendrix,Acteur/actrice,FALSE
+34,Whitney & Mark,6,FALSE,1.017233882367548,Whitney Leavitt,Téléréalité,FALSE
+34,Andy & Emma,7,FALSE,-1.8648465261654077,Andy Richter,Acteur/actrice,FALSE
+34,Danielle & Pasha,8,FALSE,-0.30792470487911267,Danielle Fishel,Acteur/actrice,FALSE
+34,Jen & Jan,9,FALSE,-0.2938334046902148,Jen Affleck,Téléréalité,FALSE
+34,Scott & Rylee,10,FALSE,-0.6045313841152615,Scott Hoying,Musique,FALSE
+34,Hilaria & Gleb,11,FALSE,0.6087681956672873,Hilaria Baldwin,Médias & autres,FALSE
+34,Lauren & Brandon,12,FALSE,-0.13810037683762477,Lauren Jauregui,Musique,FALSE
+34,Baron & Britt,13,FALSE,-0.8445043880753309,Baron Davis,Sportif,FALSE
+34,Corey & Jenna,13,FALSE,-1.570392705813373,Corey Feldman,Acteur/actrice,FALSE
+35,Ezra & Daniella,1,TRUE,0.6376366874283933,Ezra Frech,Sportif,FALSE
+35,Amber & Pasha,2,TRUE,0.774178917174884,Amber Glenn,Sportif,FALSE
+35,Connor W. & Rylee,3,TRUE,-0.7224132040364016,Connor Wood,Médias & autres,FALSE
+35,Tatyana & Jan,4,TRUE,-0.6438387150266814,Tatyana Ali,Musique,FALSE
+35,Maura & Mark,5,TRUE,0.44363851751427225,Maura Higgins,Médias & autres,FALSE
+35,Harry & Jenna,6,FALSE,0.9846210761282247,Harry Shum Jr.,Acteur/actrice,FALSE
+35,Jenna & Val,7,FALSE,0.9482935726004338,Jenna Dewan,Acteur/actrice,FALSE
+35,Julia & Ezra,8,FALSE,-0.13102193405483226,Julia Stiles,Acteur/actrice,FALSE
+35,Jackson & Emma,9,FALSE,-0.308349096334178,Jackson Olson,Sportif,FALSE
+35,Tyler & Sharna,9,FALSE,-0.6065306469700661,Tyler Cameron,Téléréalité,FALSE
+35,Guillermo & Witney,11,FALSE,-2.0240008089704973,Guillermo Rodriguez,Médias & autres,FALSE
+35,Ciara & Brandon,12,FALSE,-0.22329326594735527,Ciara Miller,Téléréalité,FALSE
+35,Taylor & Britt,13,FALSE,-0.4954578436609441,Taylor Hanson,Musique,FALSE
+35,Giada & Alan,14,FALSE,-0.9005288225259553,Giada De Laurentiis,Médias & autres,FALSE
+35,Sarah Jane & Hailey,15,FALSE,-0.6954698727831743,Sarah Jane Nader,Téléréalité,FALSE
+35,Conner L. & Adele,16,FALSE,-1.313665315257107,Conner Leavitt,Téléréalité,FALSE
